@@ -28,7 +28,7 @@ vim.opt.foldtext             = "v:lua.foldtext()"
 vim.opt.breakindent          = true
 vim.opt.clipboard            = "unnamedplus"
 vim.opt.cmdheight            = 0
-vim.opt.colorcolumn          = "72,80,100"
+vim.opt.colorcolumn          = "72,80"
 vim.opt.completeopt          = { "menuone", "noselect" }
 vim.opt.cursorline           = true
 vim.opt.fillchars            = { foldsep = " " }
