@@ -21,7 +21,10 @@ keybind = ctrl+a>k=goto_split:top
 keybind = ctrl+a>l=goto_split:right
 keybind = ctrl+a>minus=new_split:down
 
-macos-option-as-alt     = left
+macos-option-as-alt  = left
+macos-icon           = xray
+macos-titlebar-style = native
+
 mouse-scroll-multiplier = 1
 
 tab-inherit-working-directory = false
