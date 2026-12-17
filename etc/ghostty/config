@@ -9,6 +9,9 @@ auto-update-channel = tip
 
 click-repeat-interval = 500
 
+background-opacity = 0.98
+background-blur    = macos-glass-regular
+
 cursor-style-blink = true
 command = /opt/homebrew/bin/fish
 
