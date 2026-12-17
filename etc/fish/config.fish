@@ -14,6 +14,9 @@ set --export FZF_DEFAULT_COMMAND "fd --color never  --exclude .git --follow --hi
 set --export GOPRIVATE "tshaka.dev/bucket,tshaka.dev/notifications"
 set --unexport fish_greeting
 
+set --export LANG en_GB.UTF-8
+set --export LC_MONETARY en_ZA.UTF-8
+
 set --local fish_config_dir (status dirname)
 switch (uname)
     case Darwin
