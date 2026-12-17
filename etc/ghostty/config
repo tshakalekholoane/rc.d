@@ -1,5 +1,6 @@
 adjust-box-thickness       = 2
 adjust-cell-height         = 47%
+adjust-cursor-thickness    = 200%
 adjust-underline-position  = 8%
 adjust-underline-thickness = 42%
 
@@ -12,6 +13,8 @@ command = /opt/homebrew/bin/fish
 
 font-family          = SF Mono
 font-size            = 9
+font-thicken          = true
+font-thicken-strength = 8
 font-synthetic-style = no-bold,no-italic,no-bold-italic
 
 keybind = ctrl+a>equal=new_split:right
