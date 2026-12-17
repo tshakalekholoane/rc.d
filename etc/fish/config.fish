@@ -11,7 +11,7 @@ abbr --add --global vs "nvim -c \"setlocal buftype=nofile bufhidden=hide noswapf
 
 set --export CLICOLOR 1
 set --export FZF_DEFAULT_COMMAND "fd --color never  --exclude .git --follow --hidden --type file"
-set --export GOPRIVATE "tshaka.dev/{bucket,notifications}"
+set --export GOPRIVATE "tshaka.dev/bucket,tshaka.dev/notifications"
 set --unexport fish_greeting
 
 set --local fish_config_dir (status dirname)
