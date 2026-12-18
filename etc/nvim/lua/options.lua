@@ -1,16 +1,12 @@
-function _G.foldtext()
-    return ""
-end
-
 vim.diagnostic.config({
-    signs = {
-        text = {
-            [vim.diagnostic.severity.ERROR] = "",
-            [vim.diagnostic.severity.HINT]  = "",
-            [vim.diagnostic.severity.INFO]  = "",
-            [vim.diagnostic.severity.WARN]  = "",
-        },
+  signs = {
+    text = {
+      [vim.diagnostic.severity.ERROR] = "",
+      [vim.diagnostic.severity.HINT]  = "",
+      [vim.diagnostic.severity.INFO]  = "",
+      [vim.diagnostic.severity.WARN]  = "",
     },
+  },
 })
 vim.diagnostic.enable(false)
 
@@ -24,35 +20,49 @@ vim.opt.foldcolumn           = "2"
 vim.opt.foldenable           = false
 vim.opt.foldmethod           = "indent"
 vim.opt.foldnestmax          = 1
-vim.opt.foldtext             = "v:lua.foldtext()"
-vim.opt.breakindent          = true
-vim.opt.clipboard            = "unnamedplus"
-vim.opt.cmdheight            = 0
-vim.opt.colorcolumn          = "72,80"
-vim.opt.completeopt          = { "menuone", "noselect" }
-vim.opt.cursorline           = true
-vim.opt.fillchars            = { foldsep = " " }
-vim.opt.expandtab            = true
-vim.opt.shiftwidth           = 2
-vim.opt.softtabstop          = 2
-vim.opt.tabstop              = 2
-vim.opt.hlsearch             = false
-vim.opt.ignorecase           = true
-vim.opt.inccommand           = "split"
-vim.opt.incsearch            = true
-vim.opt.laststatus           = 3
-vim.opt.list                 = true
-vim.opt.listchars            = { tab = "➔ ", trail = "·" }
-vim.opt.mouse                = "a"
-vim.opt.number               = true
-vim.opt.relativenumber       = true
-vim.opt.scrolloff            = 4
-vim.opt.showmode             = false
-vim.opt.smartcase            = true
-vim.opt.spelllang            = "en_gb"
-vim.opt.spelloptions         = "camel"
-vim.opt.splitbelow           = true
-vim.opt.splitright           = true
-vim.opt.undofile             = true
-vim.opt.updatetime           = 1000
-vim.opt.wrap                 = false
+
+function _G.foldtext()
+  return ""
+end
+
+vim.opt.foldtext       = "v:lua.foldtext()"
+
+vim.opt.breakindent    = true
+vim.opt.clipboard      = "unnamedplus"
+vim.opt.cmdheight      = 0
+vim.opt.colorcolumn    = "72,80"
+vim.opt.completeopt    = { "menuone", "noselect" }
+vim.opt.cursorline     = true
+vim.opt.fillchars      = { foldsep = " " }
+vim.opt.expandtab      = true
+vim.opt.shiftwidth     = 2
+vim.opt.softtabstop    = 2
+vim.opt.tabstop        = 2
+vim.opt.guicursor      = {
+  "n-v-c:block",
+  "i-ci-ve:ver25",
+  "r-cr:hor20",
+  "o:hor50",
+  "a:blinkwait700-blinkoff400-blinkon250-Cursor/lCursor",
+  "sm:block-blinkwait175-blinkoff150-blinkon175",
+}
+vim.opt.hlsearch       = false
+vim.opt.ignorecase     = true
+vim.opt.inccommand     = "split"
+vim.opt.incsearch      = true
+vim.opt.laststatus     = 3
+vim.opt.list           = true
+vim.opt.listchars      = { tab = "➔ ", trail = "·" }
+vim.opt.mouse          = "a"
+vim.opt.number         = true
+vim.opt.relativenumber = true
+vim.opt.scrolloff      = 4
+vim.opt.showmode       = false
+vim.opt.smartcase      = true
+vim.opt.spelllang      = "en_gb"
+vim.opt.spelloptions   = "camel"
+vim.opt.splitbelow     = true
+vim.opt.splitright     = true
+vim.opt.undofile       = true
+vim.opt.updatetime     = 1000
+vim.opt.wrap           = false
